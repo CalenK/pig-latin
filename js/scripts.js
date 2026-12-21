@@ -1,5 +1,12 @@
-function pigLatin(word) {
+function pigLatin(input) {
   const p = document.createElement("p");
   let lowCase = ["a", "e", "i", "o", "u"];
   let upCase = ["A", "E", "I", "O", "U"];
+  for (let i = 0; i < input.length; i++) {
+    const c = input[i];
+    const lowVowel = lowCase.includes(c);
+    if (lowVowel === true) {
+      
+    }
+  }
 }
