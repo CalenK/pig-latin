@@ -4,8 +4,9 @@ function pigLatin(input) {
   let upCase = ["A", "E", "I", "O", "U"];
   for (let i = 0; i < input.length; i++) {
     const c = input[i];
-    const lowVowel = lowCase.includes(c);
-    if (lowVowel === true) {
+    const lowerVowel = lowCase.includes(c);
+    const upperVowel = upCase.includes(c);
+    if (lowerVowel || upperVowel === true) {
       p.append(input + "way");
       console.log(p);
     }
