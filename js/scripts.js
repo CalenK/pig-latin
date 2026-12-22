@@ -6,7 +6,8 @@ function pigLatin(input) {
     const c = input[i];
     const lowVowel = lowCase.includes(c);
     if (lowVowel === true) {
-      
+      p.append(input + "way");
+      console.log(p);
     }
   }
 }
